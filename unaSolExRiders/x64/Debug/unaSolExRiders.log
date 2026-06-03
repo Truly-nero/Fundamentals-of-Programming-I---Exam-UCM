@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Users\NEVADO\Documents\PLIKI\INGENIERÍA I\PRIMER AÑO\FP I\EXAMENES ANTERIORES\unaSolExRiders\unaSolExRiders\main.cpp(205,27): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+  unaSolExRiders.vcxproj -> C:\Users\NEVADO\Documents\PLIKI\INGENIERÍA I\PRIMER AÑO\FP I\EXAMENES ANTERIORES\unaSolExRiders\x64\Debug\unaSolExRiders.exe
